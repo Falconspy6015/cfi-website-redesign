@@ -1,0 +1,413 @@
+[
+  {
+    "path": "/clubs/envisage",
+    "floor": "First floor",
+    "title": "Envisage",
+    "logoImage": "",
+    "accent": "#a476ff",
+    "category": "Games & interactive media",
+    "description": "Game development, interactive media and digital experiences.",
+    "intro": "Envisage is where code, art and interaction come together. Explore how game development and digital experiences turn ideas into things people can play with.",
+    "focus": [
+      "Game development",
+      "Interactive media",
+      "Digital experiences"
+    ],
+    "contactEmail": "envisage_cfi@smail.iitm.ac.in",
+    "website": {
+      "label": "CFI profile",
+      "url": "https://cfi.iitm.ac.in/clubs/team-envisage"
+    },
+    "achievements": [
+      "3D Waterfall, Virtual Instruments and Smart Mirror projects represented Envisage at the Inter-IIT Engineers’ Conclave."
+    ],
+    "projects": [
+      "Virtual Funzone — browser games built with Unity.",
+      "Radiant Troupe — illuminated EL-wire dance costumes synced to music.",
+      "Zenith — a Unity space-shooter game.",
+      "Persistence of Vision display and projection mapping."
+    ],
+    "symbol": "E",
+    "related": [
+      "/clubs/pdc",
+      "/clubs/electronics",
+      "/clubs/3dp"
+    ],
+    "founded": "20xx",
+    "activities": [],
+    "competitions": [],
+    "groupPhoto": "",
+    "achievementImage": "",
+    "projectImage": "",
+    "customSections": [],
+    "updatedAt": "2026-11-26T12:03:12.363Z",
+    "updatedBy": "admin"
+  },
+  {
+    "path": "/clubs/electronics",
+    "floor": "First floor",
+    "title": "Electronics Club",
+    "logoImage": null,
+    "accent": "#f0aa45",
+    "category": "Circuits, embedded systems & hardware",
+    "description": "Electronics, embedded systems and hardware prototyping.",
+    "intro": "The Electronics Club explores the building blocks behind connected devices and engineered systems, from electronic circuits to embedded hardware prototypes.",
+    "focus": [
+      "Electronics",
+      "Embedded systems",
+      "Hardware prototyping"
+    ],
+    "website": {
+      "label": "Electronics Club",
+      "url": "https://cfi.iitm.ac.in/elec-club/index.html"
+    },
+    "achievements": [
+      "Placed 3rd at TechnoVIT in September 2022.",
+      "Mega Sessions attracted more than 150 participants in each of their first two years."
+    ],
+    "projects": [
+      "ESP32-S3 development boards with Wi-Fi and Bluetooth.",
+      "MAARG indoor audio guide, a smart tripod, VR haptic glove, EMG sensor and helmet heads-up display."
+    ],
+    "symbol": "⌁",
+    "related": [
+      "/clubs/ibot",
+      "/clubs/3dp",
+      "/clubs/aero"
+    ]
+  },
+  {
+    "path": "/clubs/3dp",
+    "floor": "First floor",
+    "title": "3D Printing Club",
+    "logoImage": null,
+    "accent": "#e9a640",
+    "category": "Additive manufacturing & prototyping",
+    "description": "3D printing, additive manufacturing and rapid prototyping.",
+    "intro": "3DP helps ideas take physical form. Explore 3D printing and additive manufacturing as ways to prototype, test and refine new concepts.",
+    "focus": [
+      "3D printing",
+      "Additive manufacturing",
+      "Rapid prototyping"
+    ],
+    "website": {
+      "label": "CFI profile",
+      "url": "https://cfi.iitm.ac.in/discourse/"
+    },
+    "achievements": [
+      "Founded in 2015 to build 3D printers and promote rapid prototyping at CFI."
+    ],
+    "projects": [
+      "3D-printed prototypes and custom parts made with other CFI clubs.",
+      "Exploration of multiple 3D-printing technologies and in-house printer builds."
+    ],
+    "symbol": "▧",
+    "related": [
+      "/clubs/pdc",
+      "/clubs/electronics",
+      "/clubs/aero"
+    ]
+  },
+  {
+    "path": "/clubs/pdc",
+    "floor": "First floor",
+    "title": "PDC",
+    "logoImage": null,
+    "accent": "#59c58b",
+    "category": "Product design & development",
+    "description": "Product design, design thinking and product development.",
+    "intro": "PDC brings design thinking into the process of making useful products, from understanding a problem to shaping and developing a possible solution.",
+    "focus": [
+      "Product design",
+      "Design thinking",
+      "Product development"
+    ],
+    "contactEmail": "pdc_cfi@smail.iitm.ac.in",
+    "website": {
+      "label": "CFI profile",
+      "url": "https://cfi.iitm.ac.in/clubs/product-design-club"
+    },
+    "achievements": [
+      "Runs the annual Freshie Design Challenge, introducing first-year students to product design through Fusion 360."
+    ],
+    "projects": [
+      "Design-thinking workshops inspired by IDEO methods.",
+      "Product-design and entrepreneurship learning through CFI Summer School and online content."
+    ],
+    "symbol": "◇",
+    "related": [
+      "/clubs/3dp",
+      "/clubs/envisage",
+      "/clubs/electronics"
+    ]
+  },
+  {
+    "path": "/clubs/sahaay",
+    "floor": "Terrace",
+    "title": "Sahaay",
+    "logoImage": null,
+    "accent": "#ee5b63",
+    "category": "Technology for community needs",
+    "description": "Technology-led projects addressing social and community needs.",
+    "intro": "Sahaay focuses on applying technology to real needs in communities. The work starts with people and the challenges they face, then explores practical ways to help.",
+    "focus": [
+      "Community needs",
+      "Technology-led projects",
+      "Practical impact"
+    ],
+    "contactEmail": "teamsahaay_cfi@smail.iitm.ac.in",
+    "website": {
+      "label": "CFI profile",
+      "url": "https://cfi.iitm.ac.in/clubs/team-sahaay"
+    },
+    "achievements": [
+      "Selected among 50 teams globally for the Hult Prize Singapore Regional Finals and received a Silver Medal at the 7th Inter-IIT Tech Meet (2018).",
+      "Restroom seat sanitation work received a Gandhian Young Technological Innovation appreciation (2017)."
+    ],
+    "projects": [
+      "Automatic Waste Segregator — sensor and computer-vision-assisted sorting.",
+      "Restroom Seat Sanitation — a mechanism designed to improve public-toilet hygiene.",
+      "Assistive and rehabilitation technologies for community needs."
+    ],
+    "symbol": "＋",
+    "related": [
+      "/clubs/pdc",
+      "/clubs/ibot",
+      "/clubs/ai"
+    ]
+  },
+  {
+    "path": "/clubs/ai",
+    "floor": "Terrace",
+    "title": "AI Club",
+    "logoImage": null,
+    "accent": "#55b5ea",
+    "category": "Artificial intelligence & machine learning",
+    "description": "Artificial intelligence, machine learning and applied research.",
+    "intro": "The AI Club explores how artificial intelligence and machine learning can be understood, built and applied to real problems through research and experimentation.",
+    "focus": [
+      "Artificial intelligence",
+      "Machine learning",
+      "Applied research"
+    ],
+    "contactEmail": "aiclubcfi@smail.iitm.ac.in",
+    "website": {
+      "label": "CFI profile",
+      "url": "https://cfi.iitm.ac.in/clubs/ai-club"
+    },
+    "achievements": [
+      "Won Cisco Convolve 2023, a pan-IIT AI/ML hackathon with 700+ teams.",
+      "Earned podium finishes across Inter-IIT Tech Meet 11.0 problem sets, including gold in DevRev and bronze in CloudPhysician–ISRO.",
+      "Published crack-detection research at ECCV 2022."
+    ],
+    "projects": [
+      "AI and machine-learning projects addressing real-world challenges.",
+      "Turing Prize / AI Alignment sessions reached 400+ attendees."
+    ],
+    "symbol": "⌘",
+    "related": [
+      "/clubs/math",
+      "/clubs/cysec",
+      "/clubs/ibot"
+    ]
+  },
+  {
+    "path": "/clubs/math",
+    "floor": "Terrace",
+    "title": "Mathematics Club",
+    "logoImage": null,
+    "accent": "#7ec655",
+    "category": "Mathematics & computational thinking",
+    "description": "Mathematics, problem solving and computational thinking.",
+    "intro": "Math Club makes space for curiosity, rigorous problem solving and the mathematical ideas that support work across science, engineering and computing.",
+    "focus": [
+      "Mathematics",
+      "Problem solving",
+      "Computational thinking"
+    ],
+    "contactEmail": "mathematicsclub_cfi@smail.iitm.ac.in",
+    "website": {
+      "label": "CFI profile",
+      "url": "https://cfi.iitm.ac.in/clubs/mathematics-club"
+    },
+    "founded": "2022",
+    "achievements": [
+      "Strategy Wars drew more than 400 participants.",
+      "The first Integration Bee in April 2023 had more than 150 participants."
+    ],
+    "projects": [
+      "Monte Carlo simulations exploring probability problems, natural selection, genetic drift and orbital dynamics.",
+      "Research and problem-solving across probability, statistics, calculus, game theory and group theory."
+    ],
+    "symbol": "∑",
+    "related": [
+      "/clubs/ai",
+      "/clubs/cysec",
+      "/clubs/envisage"
+    ]
+  },
+  {
+    "path": "/clubs/cysec",
+    "floor": "Terrace",
+    "title": "CySec",
+    "logoImage": null,
+    "accent": "#62c690",
+    "category": "Cybersecurity & ethical security research",
+    "description": "Hardware and software security, from secure system design to ethical vulnerability research.",
+    "intro": "Founded in 2023, CySec brings together students curious about how technology works and how it can fail. The club explores security across hardware and software through hands-on research, secure system building and Capture the Flag challenges.",
+    "founded": "2023",
+    "contactEmail": "exploiitm_cfi@smail.iitm.ac.in",
+    "website": {
+      "label": "exploiitm.github.io",
+      "url": "https://exploiitm.github.io"
+    },
+    "focus": [
+      "Hardware security and fault injection",
+      "Software security and vulnerability research",
+      "Secure systems and formal verification",
+      "Capture the Flag challenges"
+    ],
+    "activities": [
+      "Build and assess secure hardware and software.",
+      "Run institute-wide CTFs, including Guild CTF and Cyber 3301.",
+      "Compete in hardware and software security challenges as exploitIITM."
+    ],
+    "achievements": [
+      "2026 eCTF: first non-US team to reach the competition podium."
+    ],
+    "competitions": [
+      "2025 · MITRE eCTF — 7th internationally.",
+      "2024 · MITRE eCTF — 5th internationally.",
+      "2025 · CSAW Embedded Security Challenge — 4th internationally."
+    ],
+    "projects": [
+      "Fault injection classification (ongoing, 2026): studying voltage glitch effects on microcontrollers and identifying effective fault parameters.",
+      "MemVer (completed, 2025): memory verification using sparse Merkle trees, with a hardware storage cache on the Shakti C-Class processor.",
+      "FV-RTOS (completed, 2025): a formally verified real-time operating system, initially built in Rust and ported to C for compatibility with existing systems."
+    ],
+    "symbol": "⌑",
+    "related": [
+      "/clubs/ai",
+      "/clubs/math",
+      "/clubs/electronics"
+    ]
+  },
+  {
+    "path": "/clubs/ibot",
+    "floor": "Terrace",
+    "title": "iBot Club",
+    "logoImage": null,
+    "accent": "#f07824",
+    "category": "Robotics, automation & intelligent machines",
+    "description": "Robotics, automation and intelligent machines.",
+    "intro": "iBOT brings robotics and intelligent machines to life, combining engineering and automation to explore how machines sense, move and respond.",
+    "focus": [
+      "Robotics",
+      "Automation",
+      "Intelligent machines"
+    ],
+    "website": {
+      "label": "CFI profile",
+      "url": "https://ibotclub.github.io/"
+    },
+    "achievements": [
+      "Produced Multiple Competition Teams including",
+      "- Team Amogh",
+      "- Team Anveshak",
+      "- Team Chetak",
+      "- Team Abhiyaan"
+    ],
+    "projects": [
+      "Project NEXUS - In House humanoid Robots",
+      "Project FALCON - UGV & UAV Collab research",
+      "Project Vyuha - Embedded Swarm Robotics",
+      "Project CLIMB - Crawler Bot for weld inspection pipelines",
+      "Project REGENSIS - EEG & EMG signal controlled Prosthetic Arm & Headset",
+      "Project PRISM - Custom 6 DoF Industrial Arm"
+    ],
+    "symbol": "⊙",
+    "related": [
+      "/clubs/electronics",
+      "/clubs/ai",
+      "/clubs/aero"
+    ],
+    "founded": "2008",
+    "contactEmail": "ibot_cfi@smail.iitm.ac.in",
+    "activities": [
+      "Freshie Roadmaps",
+      "RoboNow"
+    ],
+    "competitions": [
+      "Multiple Robocon Podium Finishers"
+    ]
+  },
+  {
+    "path": "/clubs/horizon",
+    "floor": "Terrace",
+    "title": "Horizon",
+    "logoImage": null,
+    "accent": "#74c28a",
+    "category": "Physics & astronomy",
+    "description": "A student society that makes physics and astronomy approachable through talks, observing sessions and research projects.",
+    "intro": "Horizon is IIT Madras’s Physics and Astronomy society. It brings students together to learn about the universe through talks, sky-observation sessions and student research, welcoming newcomers with little or no prior experience.",
+    "focus": [
+      "Physics and astronomy talks",
+      "Night-sky observation and astrophotography",
+      "Student research projects"
+    ],
+    "contactEmail": "horizon_cfi@smail.iitm.ac.in",
+    "website": {
+      "label": "CFI profile",
+      "url": "https://cfi.iitm.ac.in/clubs/horizon"
+    },
+    "achievements": [
+      "A Horizon-originated rocketry team became the first from an IIT to qualify for the Spaceport America Cup (2022).",
+      "Placed in the top 10 IITs in the Inter-IIT Tech Meet 2021 ISRO Astrosat visualisation challenge.",
+      "Participated in the SWAN and Guru Dhwani radio-antenna design challenges."
+    ],
+    "projects": [
+      "Astroweek — introductory talks and observation sessions.",
+      "Radio-antenna design for observing Jupiter’s radio emissions.",
+      "Astrosat visualisation tool for Inter-IIT Tech Meet 2021."
+    ],
+    "symbol": "↗",
+    "related": [
+      "/clubs/aero",
+      "/clubs/sahaay",
+      "/clubs/ibot"
+    ]
+  },
+  {
+    "path": "/clubs/aero",
+    "floor": "Terrace",
+    "title": "Aero Club",
+    "logoImage": null,
+    "accent": "#6e9eea",
+    "category": "Aeromodelling & aerial robotics",
+    "description": "A student club for drone and aircraft enthusiasts, building and flying their own craft.",
+    "intro": "Aero is one of CFI’s early clubs, bringing together students interested in drones, aircraft and aerial robotics. The club builds its own craft, runs workshops and participates in national and international competitions.",
+    "focus": [
+      "Aerial robotics",
+      "Aircraft systems",
+      "Flight technology"
+    ],
+    "contactEmail": "aeroclub_cfi@smail.iitm.ac.in",
+    "website": {
+      "label": "CFI profile",
+      "url": "https://cfi.iitm.ac.in/clubs/aero-club"
+    },
+    "achievements": [
+      "Won gold at the 2021 Inter-IIT 9.0 DRDO DGRE Vision-Based Obstacle Avoidance Drone event.",
+      "Project GAIA placed 4th in the National Robotics Competition 2022 among 200+ teams."
+    ],
+    "projects": [
+      "Project GAIA — autonomous drone with a manipulator arm designed to support seed planting in hard-to-reach areas."
+    ],
+    "symbol": "⌁",
+    "related": [
+      "/clubs/electronics",
+      "/clubs/ibot",
+      "/clubs/3dp"
+    ]
+  }
+]

@@ -1,105 +1,145 @@
 
-import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
+import TransitionScreen from "../../components/TransitionScreen";
 import "./Abhiyaan.css";
+import Hotspot from "../../components/Hotspot";
+import boltAsset from "../../assets/bolt.png"; // Replace with your actual filename
+import { useEffect, useState } from "react";
+import AbhiyaanGlossary from "./AbhiyaanGlossary";
+import TeamExploreCards from "../../components/TeamExploreCards";
+import FloorLocationCard from "../../components/FloorLocationCard";
+import { useGlossaryState } from "../../context/GlossaryStateContext";
+import boltVideo from "../../assets/videos/bolt-demo.mp4";
 
-const sections = [
-  {
-    number: "01",
-    title: "About the Team",
-    description:
-      "Discover Abhiyaan, its mission, the people behind it, and the work happening within the team.",
-  },
-  {
-    number: "02",
-    title: "Projects & Achievements",
-    description:
-      "A space to showcase ongoing projects, competition results, technical milestones, and past achievements.",
-  },
-  {
-    number: "03",
-    title: "Join the Team",
-    description:
-      "Learn about the skills, opportunities, and recruitment process for becoming part of Abhiyaan.",
-  },
-];
+import abhiyaanWorkspace from "../../assets/abhiyaan-workspace.png";
 
 function Abhiyaan() {
+  const navigate = useNavigate();
+  const [transition, setTransition] = useState(null);
+  const [boltOpen, setBoltOpen] = useState(false);
+  const { glossaryOpen, setGlossaryOpen } = useGlossaryState();
+
+  useEffect(() => {
+    const handleKeyDown = (event) => {
+      if (event.key?.toLowerCase() === "e" && !event.repeat) {
+        setGlossaryOpen((open) => {
+          const nextOpen = !open;
+  
+          if (nextOpen) {
+            setBoltOpen(false);
+          }
+  
+          return nextOpen;
+        });
+      }
+  
+      if (event.key === "Escape") {
+        setGlossaryOpen(false);
+        setBoltOpen(false);
+      }
+    };
+  
+    window.addEventListener("keydown", handleKeyDown);
+  
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, []);
+
   return (
-    <main className="abhiyaan-page">
-      <nav className="abhiyaan-nav">
-        <Link to="/" className="abhiyaan-brand">
-          <span className="abhiyaan-brand-mark">CΦ</span>
-          <span>CFI <small>IIT MADRAS</small></span>
-        </Link>
+    <>
+    <main className="abhiyaan-environment">
+      <img
+        className="abhiyaan-background"
+        src={abhiyaanWorkspace}
+        alt="Abhiyaan workspace"
+      />
 
-        <Link to="/" className="abhiyaan-home">
-          ← HOME
-        </Link>
-      </nav>
+      <div className="abhiyaan-overlay">
 
-      <section className="abhiyaan-hero">
-        <div className="abhiyaan-hero-content">
-          <div className="abhiyaan-eyebrow">
-            <span />
-            COMPETITION TEAMS / 01
-          </div>
+{!glossaryOpen && <TeamExploreCards currentTeam="Abhiyaan" />}
 
-          <h1>ABHIYAAN<span>.</span></h1>
+{/* BOLT interactive marker */}
+<Hotspot
+  asset={boltAsset}
+  label="BOLT"
+  className="abhiyaan-bolt-hotspot"
+  onClick={() => setBoltOpen(true)}
+/>
 
-          <p className="abhiyaan-subtitle">
-            Engineering ideas into reality.
-          </p>
+{/* BOLT information popup */}
+{boltOpen && (
+  <div 
+    className="bolt-popup-backdrop"
+    onClick={() => setBoltOpen(false)}
+    >
+    <div
+      className="bolt-popup"
+     onClick = {(event) => event.stopPropagation()}
+     >
+    <button
+      className="bolt-close"
+      onClick={() => setBoltOpen(false)}
+      aria-label="Close BOLT details"
+    >
+      x
+    </button>
 
-          <p className="abhiyaan-intro">
-            Welcome to the Abhiyaan team page at CFI, IIT Madras.
-            Explore the team's work, projects, achievements, and
-            opportunities to get involved.
-          </p>
+    <div className="bolt-eyebrow">
+      AUTONOMOUS CAMPUS BUGGY
+    </div>
 
-          <a href="#abhiyaan-sections" className="abhiyaan-cta">
-            EXPLORE THE TEAM <span>↘</span>
-          </a>
-        </div>
+    <h2>BOLT<span>.</span></h2>
 
-        <div className="abhiyaan-hero-index">
-          <span>CFI</span>
-          <span>TEAM PROFILE</span>
-        </div>
-      </section>
+    <div className="bolt-video-container">
+      <video
+        src={boltVideo} // Replace with your actual video file path
+        autoPlay
+        muted
+        controls
+        playsInline
+      />
+    </div>
 
-      <section
-        id="abhiyaan-sections"
-        className="abhiyaan-sections"
-      >
-        <div className="abhiyaan-section-heading">
-          <div>
-            <span className="abhiyaan-eyebrow">GET TO KNOW US</span>
-            <h2>Inside Abhiyaan</h2>
-          </div>
-          <span className="abhiyaan-section-count">03 SECTIONS</span>
-        </div>
+    <p className="bolt-description">
+      BOLT is Abhiyaan's autonomous campus buggy, built to
+      explore autonomous mobility through real-world testing.
+      It provides a platform for developing and validating
+      perception, mapping, navigation and control systems.
+    </p>
 
-        <div className="abhiyaan-card-grid">
-          {sections.map((section) => (
-            <article className="abhiyaan-card" key={section.number}>
-              <span className="abhiyaan-card-number">
-                {section.number}
-              </span>
+    <div className="bolt-features">
+      <span>01 / AUTONOMOUS NAVIGATION</span>
+      <span>02 / PERCEPTION & MAPPING</span>
+      <span>03 / REAL-WORLD TESTING</span>
+    </div>
 
-              <h3>{section.title}</h3>
-              <p>{section.description}</p>
+</div>
+  </div>
+)}
 
-              <span className="abhiyaan-card-arrow">↗</span>
-            </article>
-          ))}
-        </div>
-      </section>
 
-      <footer className="abhiyaan-footer">
-        <span>CENTRE FOR INNOVATION · IIT MADRAS</span>
-        <Link to="/">BACK TO CFI HOME ↗</Link>
-      </footer>
+        {/* Persistent CFI branding */}
+       
+
+               {/* Add workspace hotspots here */}
+
+               {glossaryOpen && (
+          <AbhiyaanGlossary currentTeam="Abhiyaan"
+            onClose={() => setGlossaryOpen(false)}
+          />
+        )}
+      </div>
+
+      {transition && (
+  <TransitionScreen
+    destination="CFI"
+    onComplete={() => navigate(transition.destination)}
+  />
+)}
     </main>
+    {!glossaryOpen && !boltOpen && <FloorLocationCard name="Abhiyaan" floor="Ground floor" subtitle="Autonomous systems and mobility" accent="#f3d51e" className="floor-location-card--team" />}
+    </>
   );
 }
 

@@ -1,6 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
-function TrophyGlossary({ onClose}) {
+function TrophyGlossary({ onClose, selectedTrophyId = 1 }) {
   
   const trophies = [
     {
@@ -50,7 +50,12 @@ function TrophyGlossary({ onClose}) {
     },
   ];
 
-  const [selectedTrophy, setSelectedTrophy] = useState(trophies[0]);
+  const [selectedTrophy, setSelectedTrophy] = useState(
+    trophies.find((trophy) => trophy.id === selectedTrophyId) || trophies[0]
+  );
+  useEffect(() => {
+    setSelectedTrophy(trophies.find((trophy) => trophy.id === selectedTrophyId) || trophies[0]);
+  }, [selectedTrophyId]);
   const [filter, setFilter] = useState("All");
 
   const filteredTrophies =
@@ -66,7 +71,13 @@ function TrophyGlossary({ onClose}) {
         
         <div className="trophy-glossary-heading">
           
-          <span className="key-box">E</span>
+          <button
+            type="button"
+            className="key-box trophy-close-key"
+            onClick={onClose}
+            aria-label="Close trophy glossary"
+            title="Close glossary"
+          >E</button>
 
           <div>
             <strong>Trophy Glossary</strong>

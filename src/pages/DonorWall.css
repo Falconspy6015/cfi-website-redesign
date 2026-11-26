@@ -1,0 +1,77 @@
+.donor-wall-page { --donor-gold: #d8b878; color: #f5f3ee; }
+.donor-wall-environment { background: radial-gradient(ellipse at 74% 18%, rgba(80,61,31,.25), transparent 45%), #08090b; }
+.donor-wall-environment .wof-hero { filter: saturate(.78); }
+.donor-directory-launcher, .donor-all-supporters { border-color: rgba(216,184,120,.42) !important; }
+
+.donor-directory {
+  position: absolute; z-index: 15; inset: 0; display: flex; flex-direction: column;
+  padding: clamp(20px, 3.2vw, 48px); padding-top: clamp(78px, 10vh, 106px);
+  background: radial-gradient(ellipse at 50% 0, rgba(64,49,27,.36), transparent 48%), rgba(6,8,10,.94);
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+}
+.donor-directory-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; padding-bottom: clamp(16px,2.3vh,25px); border-bottom: 1px solid rgba(216,184,120,.18); }
+.donor-directory-header > div > span, .donor-directory-section-heading > span { color: rgba(216,184,120,.8); font-size: 9px; font-weight: 700; letter-spacing: .18em; }
+.donor-directory-header h1 { margin: 7px 0 3px; font-size: clamp(27px,3.2vw,42px); font-weight: 550; letter-spacing: -.045em; }
+.donor-directory-header p { margin: 0; color: rgba(245,243,238,.56); font-size: 12px; }
+.donor-directory-header > button { display: flex; align-items: center; gap: 10px; padding: 8px 11px; border: 1px solid rgba(216,184,120,.32); border-radius: 7px; color: #f5f3ee; background: rgba(255,255,255,.04); font: inherit; font-size: 9px; font-weight: 700; letter-spacing: .08em; cursor: pointer; }
+.donor-directory-header > button .key-box { width: 25px; height: 25px; box-sizing: border-box; color: var(--donor-gold); border-color: rgba(216,184,120,.42); font-size: 11px; }
+.donor-directory-header > button:hover { background: rgba(216,184,120,.12); }
+.donor-directory-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(165px,.72fr) minmax(280px,1.35fr) minmax(220px,.9fr); gap: clamp(14px,2vw,28px); padding: clamp(17px,2.4vh,26px) 0; }
+.donor-directory-categories { align-self: start; padding: 13px; border: 1px solid rgba(255,255,255,.09); border-radius: 10px; background: rgba(255,255,255,.035); }
+.donor-directory-categories > p { margin: 2px 5px 10px; color: rgba(245,243,238,.4); font-size: 8px; font-weight: 700; letter-spacing: .16em; }
+.donor-directory-categories > button { width: 100%; display: grid; grid-template-columns: 20px minmax(0,1fr) auto; align-items: center; gap: 8px; padding: 11px 7px; border: 0; border-bottom: 1px solid rgba(255,255,255,.07); border-radius: 5px; color: rgba(245,243,238,.66); background: transparent; text-align: left; font: inherit; font-size: 10px; cursor: pointer; }
+.donor-directory-categories > button > span:first-child { color: var(--donor-gold); font-size: 14px; }
+.donor-directory-categories > button b { color: rgba(216,184,120,.55); font-weight: 400; }
+.donor-directory-categories > button.is-selected, .donor-directory-categories > button:hover { color: #fff; background: rgba(216,184,120,.09); }
+.donor-directory-list { min-width: 0; overflow: auto; padding: 3px 4px; scrollbar-width: thin; scrollbar-color: rgba(216,184,120,.4) transparent; }
+.donor-directory-section-heading { margin-bottom: 12px; }
+.donor-directory-section-heading h2 { margin: 6px 0 0; font-size: clamp(16px,1.5vw,20px); font-weight: 550; letter-spacing: -.02em; }
+.donor-directory-row { width: 100%; display: grid; grid-template-columns: 36px minmax(0,1fr) 22px; align-items: center; gap: 12px; padding: 13px 11px; border: 0; border-bottom: 1px solid rgba(255,255,255,.08); border-radius: 6px; color: #f5f3ee; background: transparent; text-align: left; cursor: pointer; }
+.donor-directory-row:hover, .donor-directory-row.is-selected { background: rgba(216,184,120,.085); }
+.donor-directory-number { color: rgba(216,184,120,.7); font-size: 10px; letter-spacing: .08em; }
+.donor-directory-row > span:nth-child(2) { display: flex; flex-direction: column; gap: 4px; }
+.donor-directory-row strong { font-size: 12px; font-weight: 550; }
+.donor-directory-row small { color: rgba(245,243,238,.48); font-size: 10px; }
+.donor-directory-row-arrow { color: rgba(216,184,120,.7); font-size: 15px; }
+.donor-directory-detail { align-self: stretch; min-height: 0; padding: clamp(17px,2vw,26px); border: 1px solid rgba(216,184,120,.2); border-radius: 10px; background: linear-gradient(145deg,rgba(62,48,28,.35),rgba(255,255,255,.025)); }
+.donor-directory-detail > span { color: rgba(216,184,120,.78); font-size: 8px; font-weight: 700; letter-spacing: .16em; }
+.donor-detail-icon { width: 47px; height: 47px; display: grid; place-items: center; margin-top: clamp(16px,3vh,35px); border: 1px solid rgba(216,184,120,.32); border-radius: 50%; color: var(--donor-gold); font-size: 23px; }
+.donor-directory-detail h2 { margin: 15px 0 8px; font-size: clamp(18px,2vw,26px); font-weight: 550; line-height: 1.14; letter-spacing: -.035em; }
+.donor-directory-detail p { max-width: 34em; margin: 0; color: rgba(245,243,238,.58); font-size: 11px; line-height: 1.7; }
+.donor-directory-detail a { display: inline-flex; align-items: center; gap: 10px; margin-top: 23px; padding-bottom: 5px; border-bottom: 1px solid rgba(216,184,120,.38); color: var(--donor-gold); text-decoration: none; font-size: 10px; }
+.donor-directory-footer { display: flex; justify-content: space-between; gap: 15px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.1); color: rgba(245,243,238,.36); font-size: 9px; letter-spacing: .04em; }
+.donor-directory-footer a { color: rgba(216,184,120,.75); text-decoration: none; }
+
+@media (max-width: 760px) {
+  .donor-directory { padding: 70px 16px 14px; }
+  .donor-directory-header { gap: 10px; padding-bottom: 12px; }
+  .donor-directory-header > div > span { font-size: 7px; }
+  .donor-directory-header h1 { margin-top: 5px; font-size: 25px; }
+  .donor-directory-header p { max-width: 34ch; font-size: 10px; line-height: 1.4; }
+  .donor-directory-header > button { gap: 6px; padding: 6px; font-size: 7px; }
+  .donor-directory-header > button .key-box { width: 22px; height: 22px; font-size: 9px; }
+  .donor-directory-body { grid-template-columns: minmax(0,1fr); grid-template-rows: auto minmax(120px,1fr) auto; gap: 10px; padding: 11px 0; overflow: auto; }
+  .donor-directory-categories { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3px; padding: 7px; }
+  .donor-directory-categories > p { grid-column: 1/-1; margin: 0 4px 4px; }
+  .donor-directory-categories > button { grid-template-columns: 18px minmax(0,1fr); gap: 5px; padding: 7px 5px; font-size: 8px; }
+  .donor-directory-categories > button b { display: none; }
+  .donor-directory-categories > button > span:first-child { font-size: 12px; }
+  .donor-directory-list { min-height: 0; padding: 0 2px; }
+  .donor-directory-section-heading { margin-bottom: 5px; }
+  .donor-directory-section-heading > span { font-size: 7px; }
+  .donor-directory-section-heading h2 { margin-top: 3px; font-size: 14px; }
+  .donor-directory-row { grid-template-columns: 26px minmax(0,1fr) 18px; gap: 8px; padding: 8px 7px; }
+  .donor-directory-row strong { font-size: 10px; }
+  .donor-directory-row small { font-size: 8px; }
+  .donor-directory-detail { padding: 11px 13px; }
+  .donor-directory-detail > span { font-size: 7px; }
+  .donor-detail-icon { width: 30px; height: 30px; margin-top: 7px; font-size: 16px; }
+  .donor-directory-detail h2 { margin: 7px 0 4px; font-size: 16px; }
+  .donor-directory-detail p { font-size: 9px; line-height: 1.45; }
+  .donor-directory-detail a { margin-top: 8px; font-size: 8px; }
+  .donor-directory-footer { padding-top: 8px; font-size: 7px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .donor-wall-environment .wof-hero { transition: none; }
+}

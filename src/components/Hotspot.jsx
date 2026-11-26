@@ -1,10 +1,10 @@
-function Hotspot({ asset, label, style, onClick }) {
+function Hotspot({ asset, label, style, onClick, className = "" }) {
 
     
 
     return (
       <button
-        className="hotspot"
+        className={`hotspot ${className}`.trim()}
         style={style}
         onClick={onClick}
         aria-label={label}

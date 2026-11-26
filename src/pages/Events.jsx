@@ -1,5 +1,8 @@
+import FloorLocationCard from "../components/FloorLocationCard";
+
 function Events() {
     return (
+      <>
       <main
         style={{
           minHeight: "100vh",
@@ -22,6 +25,8 @@ function Events() {
           </p>
         </div>
       </main>
+      <FloorLocationCard name="Events" floor="Centre for Innovation" subtitle="Events, showcases and gatherings" />
+      </>
     );
   }
   

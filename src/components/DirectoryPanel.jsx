@@ -4,6 +4,7 @@ function DirectoryPanel({
     items,
     onBack,
     onNavigate,
+    onSelect,
   }) {
     return (
       <div className="ground-floor-content">
@@ -18,7 +19,7 @@ function DirectoryPanel({
             <button
               key={item.number}
               className="ground-floor-destination"
-              onClick={() => onNavigate(item.path)}
+              onClick={() => onSelect ? onSelect(item) : onNavigate(item.path)}
             >
               <span className="destination-number">
                 {item.number}
